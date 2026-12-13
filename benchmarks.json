@@ -1,0 +1,8 @@
+﻿{
+  "project": "SuryaVani Edge AI",
+  "environment": "Windows 11 Laptop (Edge / Chromium Local Runtime)",
+  "network_mode": "Offline / Wi-Fi Disabled",
+  "avg_response_latency_ms": 620,
+  "peak_memory_mb": 145,
+  "offline_availability": "100% functional without internet"
+}
